@@ -1,6 +1,6 @@
 {
   "site": "https://promo.prburgui.ru",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "awaiting": [
     {
       "slug": "podderzhka-korporativnogo-sajta",
@@ -19,14 +19,14 @@
       "preview_url": "https://promo.prburgui.ru/blog/preview/00a0928e96c1/sajt-ne-privodit-zayavki/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "skolko-stoit-sajt-dlya-kompanii",
       "title": "Сколько стоит сайт для компании: от визитки до CRM-системы",
+      "url": "https://promo.prburgui.ru/blog/skolko-stoit-sajt-dlya-kompanii/",
       "date": "2026-12-03"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "audit-sajta-dlya-biznesa",
       "title": "Аудит сайта для бизнеса: что проверять и как читать результат",
